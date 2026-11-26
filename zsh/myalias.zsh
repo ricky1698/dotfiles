@@ -147,9 +147,9 @@ npm-update-global() {
         "@google/gemini-cli"
         "@openai/codex"
         "@github/copilot"
-        "opencode-ai"
+        "@opencode/cli"
     )
-    
+
     echo "Updating global npm packages..."
     for pkg in "${packages[@]}"; do
         echo "→ Updating $pkg..."
